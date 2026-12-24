@@ -6,6 +6,8 @@ These 25 websites make songs or background music from text and say they are free
 
 This list is kept by [Free AI Music Maker](https://freeaimusicmaker.com), which is one of the 25. Its row was filled in the same way as the others, catch included.
 
+![25 AI music makers sorted by whether you can keep a free song: 4 with no limit, 13 with a set number of songs you can save, 8 where saving costs money or is not offered](overview.png)
+
 ## No limit on the number of songs
 
 | Site | Account | You can save | You may sell the song | What you need |
