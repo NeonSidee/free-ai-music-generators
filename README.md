@@ -22,6 +22,7 @@ The first three make the song on your own computer, so nobody pays for a server 
 | Site | Free songs | Account | You can save | You may sell the song |
 |---|---|---|---|---|
 | [Audora](https://audoramusic.app) | 10 a day, up to 6 minutes each | No | MP3 | Yes |
+| [ElevenMusic](https://elevenmusic.io/pricing) | 25 a day, 5 of them to download | Yes | Yes | Yes, with a "Made with ElevenMusic" credit, but not on Spotify and the like |
 | [Google Flow Music](https://www.flowmusic.app/pricing) | Daily credits, number not given | Google account, 18 or older | MP3, WAV, M4A | Google says it claims no ownership and points to its terms |
 | [AISong](https://aisong.io/pricing) | Up to 20 credits a day, enough for 4 songs | Not stated | MP3, "during the free trial" | Personal use only |
 | [Magic Hour](https://magichour.ai/products/ai-music-generator) | 3 a day. Without an account they are 30 seconds long | No | Yes | Personal use only |
@@ -31,7 +32,6 @@ The first three make the song on your own computer, so nobody pays for a server 
 | [onlymusic.ai](https://onlymusic.ai/pricing) | Daily credits, number not given | You can try first, then yes | MP3 | After any purchase |
 | [Stable Audio](https://stableaudio.com/pricing) | 50 credits a month, about 12 tracks | Yes | Yes | Yes |
 | [Mubert](https://mubert.com/render/pricing) | 25 instrumentals a month, no singing | Yes | 5 MP3 a month | No |
-| [ElevenLabs](https://elevenlabs.io/pricing) | 10,000 credits a month, shared with their voice tools | Yes | Not stated on the pricing page | From the paid plans up |
 | [AI Song Creator](https://aisongcreator.app/pricing) | 1 try a month, which makes 2 songs | Not stated | 1 credit for each song, free credits count | Personal use only |
 | [AIVA](https://www.aiva.ai) | 3 downloads a month, up to 3 minutes each | Yes | MP3, MIDI | No, and you have to credit AIVA |
 
@@ -39,7 +39,7 @@ The first three make the song on your own computer, so nobody pays for a server 
 
 | Site | Free songs | Account | Saving the song |
 |---|---|---|---|
-| [Suno](https://suno.com/pricing) | 50 credits a day, enough for 10 songs, for personal use | Yes | No monthly downloads. Accounts opened before 3 September 2026 get [up to 7 in total](https://help.suno.com/en/articles/13876865) |
+| [Suno](https://suno.com/pricing) | 50 credits a day, enough for 10 songs, for personal use | Yes | No monthly downloads. Accounts from before 3 September 2026 get [up to 7 trial downloads](https://help.suno.com/en/articles/13876865), newer ones get one now and then |
 | [Udio](https://www.udio.com/pricing) | 10 credits a day, up to 100 a month | Yes | [Switched off](https://help.udio.com/en/articles/12683565-changes-associated-with-the-universal-music-group-umg-partnership) |
 | [MusicHero](https://musichero.ai/pricing) | 25 credits a day, about 10 songs by their count | 5 credits without one | Paid plans |
 | [SongGenerator.io](https://songgenerator.io/pricing) | 25 credits a day | They say no | Paid plans, or $2.99 for one MP3 |
@@ -69,10 +69,10 @@ Free AI Music Maker, Swara Sound and tabmade. All three work on your own compute
 Audora gives the most without an account, 10 songs a day. Treblo has no limit but wants an account. Free AI Music Maker runs on some newer phones and tells you before it downloads anything.
 
 **Which ones sing my own lyrics?**
-The four without a limit all do, and so do Audora, TuneSplit, Suno and Udio. Mubert's free plan has no singing.
+The four without a limit all do, and so do Audora, ElevenMusic, TuneSplit, Suno and Udio. Mubert's free plan has no singing.
 
 **Can I sell a song I made for free?**
-Free AI Music Maker, Swara Sound, Treblo, Audora, TuneSplit and Stable Audio say yes. Suno, AISong, AI Song Creator and Magic Hour say personal use only. Plans change, so read the page again before you put a song on Spotify or in an advert.
+Free AI Music Maker, Swara Sound, Treblo, Audora, TuneSplit and Stable Audio say yes. ElevenMusic says yes if you credit it, but the song can't go on streaming services. Suno, AISong, AI Song Creator and Magic Hour say personal use only. Plans change, so read the page again before you put a song on Spotify or in an advert.
 
 **Which one sounds best?**
 This list doesn't score sound. Give two of them the same lyrics and listen.
