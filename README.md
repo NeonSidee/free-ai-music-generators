@@ -32,6 +32,7 @@ The first three make the song on your own computer, so nobody pays for a server 
 | [Stable Audio](https://stableaudio.com/pricing) | 50 credits a month, about 12 tracks | Yes | Yes | Yes |
 | [Mubert](https://mubert.com/render/pricing) | 25 instrumentals a month, no singing | Yes | 5 MP3 a month | No |
 | [ElevenLabs](https://elevenlabs.io/pricing) | 10,000 credits a month, shared with their voice tools | Yes | Not stated on the pricing page | From the paid plans up |
+| [AI Song Creator](https://aisongcreator.app/pricing) | 1 try a month, which makes 2 songs | Not stated | 1 credit for each song, free credits count | Personal use only |
 | [AIVA](https://www.aiva.ai) | 3 downloads a month, up to 3 minutes each | Yes | MP3, MIDI | No, and you have to credit AIVA |
 
 ## Free to make, but saving the song costs money or isn't possible
@@ -43,10 +44,11 @@ The first three make the song on your own computer, so nobody pays for a server 
 | [MusicHero](https://musichero.ai/pricing) | 25 credits a day, about 10 songs by their count | 5 credits without one | Paid plans |
 | [SongGenerator.io](https://songgenerator.io/pricing) | 25 credits a day | They say no | Paid plans, or $2.99 for one MP3 |
 | [Boomy](https://boomy.com/pricing) | 25 saved songs | Yes | Paid plans |
-| [AI Song Creator](https://aisongcreator.app/pricing) | 1 try a month, which makes 2 songs | Not stated | 1 credit for each song |
 | [FreeMusic AI](https://www.freemusic.ai/pricing) | 1 try a month, which makes 2 songs | Not stated | No |
 | [OpenMusic AI](https://www.openmusic.ai/pricing) | 1 try a month, which makes 2 songs | Not stated | No |
 | [MusicCreator AI](https://www.musiccreator.ai/pricing) | 1 try a month, which makes 2 songs | Not stated | No |
+
+The last three have nearly the same pricing page, so trying all of them gets you little more than trying one.
 
 ## Closed or renamed
 
@@ -70,7 +72,7 @@ Audora gives the most without an account, 10 songs a day. Treblo has no limit bu
 The four without a limit all do, and so do Audora, TuneSplit, Suno and Udio. Mubert's free plan has no singing.
 
 **Can I sell a song I made for free?**
-Free AI Music Maker, Swara Sound, Treblo, Audora, TuneSplit and Stable Audio say yes. Suno, AISong and Magic Hour say personal use only. Plans change, so read the page again before you put a song on Spotify or in an advert.
+Free AI Music Maker, Swara Sound, Treblo, Audora, TuneSplit and Stable Audio say yes. Suno, AISong, AI Song Creator and Magic Hour say personal use only. Plans change, so read the page again before you put a song on Spotify or in an advert.
 
 **Which one sounds best?**
 This list doesn't score sound. Give two of them the same lyrics and listen.
